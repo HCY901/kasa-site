@@ -1,0 +1,34 @@
+/* K.A.S.A. yasal sayfa stili — uygulamanın tema belirteçleriyle aynı palet. */
+:root { color-scheme: dark light; }
+* { box-sizing: border-box; }
+body {
+  margin: 0; padding: 44px 20px 72px;
+  font: 16px/1.7 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: #0D0F12; color: #F8FAFC;
+  display: flex; flex-direction: column; align-items: center;
+}
+main { width: 100%; max-width: 680px; }
+.back { color: #94A3B8; text-decoration: none; font-size: 14px; }
+.back:hover { color: #6366F1; }
+h1 { font-size: 28px; margin: 18px 0 4px; letter-spacing: -.4px; }
+.updated { color: #5B6472; font-size: 13px; margin: 0 0 32px; }
+h2 { font-size: 18px; margin: 34px 0 10px; }
+p, li { color: #94A3B8; font-size: 15px; }
+strong { color: #F8FAFC; }
+ul { padding-left: 22px; }
+li { margin-bottom: 8px; }
+.highlight {
+  background: rgba(52,211,153,.08); border: 1px solid #34D399;
+  border-radius: 12px; padding: 16px 20px; margin: 24px 0;
+}
+.highlight p { color: #34D399; margin: 0; font-size: 15px; }
+footer { color: #5B6472; font-size: 13px; margin-top: 48px; }
+footer a { color: #94A3B8; }
+@media (prefers-color-scheme: light) {
+  body { background: #F6F7F9; color: #0F172A; }
+  p, li { color: #475569; }
+  strong { color: #0F172A; }
+  .updated, footer { color: #94A3B8; }
+  .highlight { background: rgba(5,150,105,.06); border-color: #059669; }
+  .highlight p { color: #059669; }
+}

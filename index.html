@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>K.A.S.A. — Kişisel Abonelik ve Sadakat Asistanı</title>
+<meta name="description" content="Aboneliklerini ve faturalarını takip et, ödeme gününden önce uyarı al. Verilerin yalnızca cihazında.">
+<link rel="icon" href="favicon.png">
+<style>
+  :root { color-scheme: dark light; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 48px 20px 72px;
+    font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: #0D0F12; color: #F8FAFC;
+    display: flex; flex-direction: column; align-items: center;
+  }
+  main { width: 100%; max-width: 620px; }
+  .logo { width: 88px; height: 88px; border-radius: 20px; display: block; margin: 0 auto 22px; }
+  h1 { font-size: 30px; margin: 0 0 8px; text-align: center; letter-spacing: -.5px; }
+  .tag { color: #94A3B8; text-align: center; margin: 0 0 40px; font-size: 15px; }
+  .card {
+    background: rgba(255,255,255,.045); border: 1px solid rgba(255,255,255,.09);
+    border-radius: 16px; padding: 22px 24px; margin-bottom: 14px;
+  }
+  .card h2 { font-size: 16px; margin: 0 0 6px; }
+  .card p { margin: 0; color: #94A3B8; font-size: 14px; }
+  a.card { display: block; text-decoration: none; color: inherit; transition: border-color .15s; }
+  a.card:hover { border-color: #6366F1; }
+  .arrow { color: #6366F1; font-weight: 700; }
+  ul { color: #94A3B8; font-size: 14px; padding-left: 20px; }
+  li { margin-bottom: 6px; }
+  footer { color: #5B6472; font-size: 13px; text-align: center; margin-top: 40px; }
+  footer a { color: #94A3B8; }
+  @media (prefers-color-scheme: light) {
+    body { background: #F6F7F9; color: #0F172A; }
+    .card { background: #fff; border-color: rgba(15,23,42,.08); }
+    .card p, ul { color: #475569; }
+    .tag { color: #475569; }
+    footer { color: #94A3B8; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <img class="logo" src="icon.png" alt="K.A.S.A.">
+  <h1>K.A.S.A.</h1>
+  <p class="tag">Kişisel Abonelik ve Sadakat Asistanı</p>
+
+  <div class="card">
+    <h2>Ne yapar?</h2>
+    <p>Dijital aboneliklerini, faturalarını ve düzenli ödemelerini tek yerde toplar;
+    yenileme tarihinden önce seni uyarır, iptal sayfasına tek dokunuşla götürür.</p>
+    <ul style="margin-top: 14px">
+      <li>Aylık ve yıllık toplam harcama, kategori dağılımı</li>
+      <li>Ödemeden önce yerel bildirim</li>
+      <li>İptal ettiklerinden ne kadar tasarruf ettiğini gösteren sayaç</li>
+      <li>Hesap gerekmez — veriler yalnızca cihazında</li>
+    </ul>
+  </div>
+
+  <a class="card" href="gizlilik.html">
+    <h2>Gizlilik Politikası <span class="arrow">→</span></h2>
+    <p>Hangi veriler işleniyor, nerede saklanıyor.</p>
+  </a>
+
+  <a class="card" href="kosullar.html">
+    <h2>Kullanım Koşulları <span class="arrow">→</span></h2>
+    <p>Hizmet şartları ve abonelik koşulları.</p>
+  </a>
+
+  <a class="card" href="destek.html">
+    <h2>Destek <span class="arrow">→</span></h2>
+    <p>Sorun bildirimi ve iletişim.</p>
+  </a>
+
+  <footer>© 2026 K.A.S.A.</footer>
+</main>
+</body>
+</html>
